@@ -1,0 +1,15 @@
+{
+  "name": "gestao_de_professores",
+  "version": "1.0.0",
+  "description": "API de gerenciamento de professores",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "cors": "^2.8.5",
+    "nodemon": "^3.1.0"
+  }
+}
